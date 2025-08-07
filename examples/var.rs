@@ -13,6 +13,6 @@ fn main() {
     let (sum, is_positive) = add(x, y);
     let product = multiply(x, y);
     println!("Hello, world! x = {}", x);
-    println!("Sum: {}, Is Positive: {}", sum, is_positive);
+    //println!("Sum: {}, Is Positive: {}", sum, is_positive);
     println!("Product: {}", product);
 }
